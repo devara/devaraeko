@@ -13,7 +13,7 @@
 		class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 text-sm text-muted sm:flex-row sm:px-8"
 	>
 		<p class="order-2 sm:order-1">© {year} Devara Eko Katon Mahardika</p>
-		<p class="order-1 text-center font-mono text-xs text-muted/70 sm:order-2">
+		<p class="order-1 text-center font-mono text-xs text-muted/90 sm:order-2">
 			{m.built_with({}, { locale })}
 		</p>
 		<a

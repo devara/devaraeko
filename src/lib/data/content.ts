@@ -77,19 +77,19 @@ export const content: Record<Locale, ProfileContent> = {
 		meta: {
 			title: 'Devara Eko Katon Mahardika — Software Engineer',
 			description:
-				'Software Engineer with 7+ years of experience designing and building scalable software across healthcare, digital identity, e-commerce, and SaaS.'
+				'Software Engineer with 8+ years of experience designing and building scalable software across healthcare, digital identity, e-commerce, and SaaS.'
 		},
 		hero: {
 			greeting: "Hi, I'm",
 			role: 'Software Engineer',
 			tagline:
-				'7 years of building scalable software across healthcare, digital identity, e-commerce, and SaaS — with a soft spot for maintainable architecture, reusable systems, and engineering quality.',
+				'8+ years of building scalable software across healthcare, digital identity, e-commerce, and SaaS — with a soft spot for maintainable architecture, reusable systems, and engineering quality.',
 			focus: ['Architecture', 'Reusable Systems', 'Engineering Quality']
 		},
 		about: {
 			heading: 'About me',
 			body: [
-				'I am a Software Engineer with 7 years of experience designing and building scalable software across healthcare, digital identity, e-commerce, and SaaS. I care deeply about maintainable software architectures, reusable engineering foundations, and modern web applications built to scale for the long term.',
+				'I am a Software Engineer with 8+ years of experience designing and building scalable software across healthcare, digital identity, e-commerce, and SaaS. I care deeply about maintainable software architectures, reusable engineering foundations, and modern web applications built to scale for the long term.',
 				'I specialize in frontend engineering while actively contributing to backend services, API integrations, databases, and engineering standards. My daily toolkit centers on TypeScript, JavaScript, Node.js, Laravel, and modern web technologies.',
 				'I love building software that is maintainable, scalable, and genuinely enjoyable for engineers to extend — with a strong focus on code quality, developer experience, and continuous improvement.'
 			]
@@ -246,7 +246,7 @@ export const content: Record<Locale, ProfileContent> = {
 				'I’m open to conversations about engineering, architecture, or new opportunities. Drop a line — I’d love to hear from you.'
 		},
 		stats: [
-			{ value: 7, suffix: '+', label: 'Years of experience' },
+			{ value: 8, suffix: '+', label: 'Years of experience' },
 			{ value: 7, suffix: '', label: 'Companies & teams' },
 			{ value: 4, suffix: '', label: 'Core industries' }
 		]
@@ -255,7 +255,7 @@ export const content: Record<Locale, ProfileContent> = {
 		meta: {
 			title: 'Devara Eko Katon Mahardika — Software Engineer',
 			description:
-				'Software Engineer dengan 7+ tahun pengalaman merancang dan membangun software scalable di industri healthcare, digital identity, e-commerce, dan SaaS.'
+				'Software Engineer dengan 8+ tahun pengalaman merancang dan membangun software scalable di industri healthcare, digital identity, e-commerce, dan SaaS.'
 		},
 		hero: {
 			greeting: 'Halo, saya',
